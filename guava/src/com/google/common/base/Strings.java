@@ -161,7 +161,7 @@ public final class Strings {
     long longSize = (long) len * (long) count;
     int size = (int) longSize;
     if (size != longSize) {
-      throw new ArrayIndexOutOfBoundsException("Required array size too large: " + longSize);
+      throw new IllegalArgumentException("string.length() * count is too large: " + longSize);
     }
 
     char[] array = new char[size];
